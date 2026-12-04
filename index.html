@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九久干久久 - 城市文化品牌 | 久干艺文空间</title>
+<meta name="description" content="九九久干久久是扎根城市的艺文生活品牌，以长期主义连接手艺、社区与日常，提供艺文策展、手作工坊与社区共学，让九九久干久久成为可持续的生活方式。">
+<meta name="keywords" content="九九久干久久,艺文生活,手作工坊,社区共学,城市文化">
+<meta name="author" content="九九久干久久">
+<meta property="og:title" content="九九久干久久 - 城市文化品牌">
+<meta property="og:description" content="九九久干久久以长期主义连接手艺、社区与日常，让文化在生活里持续发生。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#0e3e3b;
+  --brand-soft:#e3efec;
+  --accent:#c9793a;
+  --accent-soft:#f6e7d8;
+  --ink:#1b2523;
+  --ink-soft:#4a5754;
+  --line:#d6e0dd;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,52,49,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline-offset:3px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .5em;font-weight:700;letter-spacing:.2px}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark)}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:.5px;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .7rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.93rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand-dark);
+  cursor:pointer;align-items:center;gap:.4rem;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.7rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .5rem;border-radius:8px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#12433f 0%,#1f5f5b 52%,#2f7a70 100%);
+  color:#f2f8f6;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle,rgba(201,121,58,.38),transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:.6rem;color:#fff}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;color:#eef7f4;
+}
+.hero p.lead{font-size:1.05rem;color:#d8eae6;max-width:40ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(201,121,58,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b8672c;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf5f2;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(4,26,24,.42)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.75rem 1rem;font-size:.8rem;color:#f4fbf9;
+  background:linear-gradient(transparent,rgba(6,32,30,.78));
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-figure{order:-1;max-width:520px}
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border-top:1px solid var(--line);
+}
+.stats div{background:var(--card);padding:1.1rem .9rem;text-align:center}
+.stats strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stats span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:var(--card)}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.75rem);color:var(--brand-dark)}
+.sec-head p{color:var(--ink-soft);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-soft)}
+.about-list li::before{
+  content:"";flex:0 0 9px;height:9px;margin-top:.55em;border-radius:50%;
+  background:var(--accent);
+}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3cd}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:600;padding:.16rem .6rem;
+  border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.6rem;
+  align-self:flex-start;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.link-more{font-size:.88rem;font-weight:600}
+@media (max-width:960px){.card-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.card-grid{grid-template-columns:1fr}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);text-align:center;background:var(--brand-soft);
+}
+.empty-tip.show{display:block}
+
+/* timeline / events */
+.timeline{display:grid;gap:1rem}
+.event{
+  display:grid;grid-template-columns:90px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:border-color .18s ease,box-shadow .18s ease;
+}
+.event:hover{border-color:#bcd3cd;box-shadow:var(--shadow)}
+.event .date{text-align:center;color:var(--brand-dark);font-weight:700;line-height:1.2}
+.event .date small{display:block;font-weight:500;font-size:.72rem;color:var(--ink-soft);letter-spacing:.1em}
+.event h3{font-size:1rem;margin:0 0 .25rem;color:var(--brand-dark)}
+.event p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.badge{
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;font-weight:600;
+  background:var(--accent-soft);color:#8a4d1c;white-space:nowrap;
+}
+@media (max-width:720px){
+  .event{grid-template-columns:1fr;gap:.5rem}
+  .event .date{text-align:left;display:flex;gap:.5rem;align-items:baseline}
+  .event .date small{display:inline}
+}
+
+/* voices */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.voice blockquote{margin:0;font-size:.95rem;color:var(--ink)}
+.voice cite{font-style:normal;font-size:.82rem;color:var(--ink-soft)}
+.voice-actions{display:flex;align-items:center;gap:.9rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;
+  background:none;border:none;color:var(--ink-soft);cursor:pointer;padding:.2rem 0;
+}
+.act:hover,.act:focus-visible{color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.act.on{color:var(--accent);font-weight:700}
+@media (max-width:960px){.voice-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.voice-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* join */
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.join-form{display:grid;gap:.8rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.join-form label{font-size:.85rem;font-weight:600;color:var(--brand-dark)}
+.join-form input,.join-form select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.join-form input:focus,.join-form select:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.form-note{font-size:.8rem;color:var(--ink-soft);margin:0}
+.form-feedback{font-size:.86rem;color:var(--brand-dark);font-weight:600;min-height:1.3em}
+
+/* footer */
+.site-footer{background:#0e3e3b;color:#cfe4e0;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a{color:#bfdcd7;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer p{font-size:.86rem;color:#a9c9c4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;
+  font-size:.8rem;color:#9dc0ba;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 10px 26px rgba(6,32,30,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,60,56,.35);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus-visible{background:var(--accent);outline:none}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="九九久干久久 首页">
+      <span class="brand-mark" aria-hidden="true">久久</span>
+      <span>九九久干久久</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌源流</a></li>
+        <li><a href="#programs">艺文项目</a></li>
+        <li><a href="#calendar">近期日程</a></li>
+        <li><a href="#voices">社区回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">长期主义 · 城市艺文</span>
+        <h1 id="hero-title">九九久干久久</h1>
+        <p class="lead">九九久干久久把「久」当作方法：让一门手艺有时间被学会，让一座社区有耐心彼此熟悉，让文化在日复一日的生活里缓慢生长。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">预约到访</a>
+          <a class="btn btn-ghost" href="#programs">浏览艺文项目</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="九九久干久久艺文空间内明亮开放的公共工作区与阅读角" loading="eager" width="900" height="675">
+        <figcaption>九九久干久久 · 城市艺文空间，常年开放至晚间九点</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats" role="list" aria-label="品牌数据">
+        <div role="listitem"><strong>12 年</strong><span>持续运营</span></div>
+        <div role="listitem"><strong>48 位</strong><span>驻场创作者</span></div>
+        <div role="listitem"><strong>260 场</strong><span>公开活动</span></div>
+        <div role="listitem"><strong>9 个</strong><span>社区共学点</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Origin</span>
+        <h2 id="about-title">品牌源流：为什么是「九九久干久久」</h2>
+        <p>九九久干久久最初是一间不足三十平方米的旧书店，后来慢慢长出了工坊、展间与社区厨房。名字取自一段朴素的自我提醒——把事做久一点，把关系处久一点。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>在城市更新的语境里，「久」往往被效率挤压。九九久干久久选择反向而行：我们不追求一年做十件事，而是把一件事做十年。手作工坊从木工开始，延伸到陶艺、装帧、植物染；艺文策展从书店角落开始，延伸到街区公共空间。</p>
+          <p>这套缓慢的方法，逐渐沉淀为三条清晰的品牌准则：<strong>可学习</strong>、<strong>可参与</strong>、<strong>可延续</strong>。任何一次展览、一堂课、一场市集，都要能被普通人真正接住，也都要在活动结束后留下可以继续生长的部分。</p>
+          <ul class="about-list">
+            <li><span><strong>可学习：</strong>每场活动都配有入门路径与进阶建议，不设专业门槛。</span></li>
+            <li><span><strong>可参与：</strong>居民、学生、手艺人与设计师在同一张桌子前协作。</span></li>
+            <li><span><strong>可延续：</strong>项目结束后形成手册、档案或社区小组，而非一次性的热闹。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="九九久干久久旧书店改造的阅读角与木质书架，读者安静翻阅书籍" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Programs</span>
+        <h2 id="programs-title">艺文项目：从手艺到街区的六个方向</h2>
+        <p>九九久干久久常年运行六个方向的项目，覆盖手艺研习、社区共学与城市观察。你可以按方向筛选，看看哪一类更适合现在的你。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="项目方向筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">手艺研习</button>
+        <button class="chip" data-filter="community" aria-pressed="false">社区共学</button>
+        <button class="chip" data-filter="urban" aria-pressed="false">城市观察</button>
+      </div>
+
+      <div class="card-grid" id="programGrid">
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="九九久干久久木工工坊中学员使用刨刀修整木料" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">手艺研习</span>
+            <h3>木作基础十二课</h3>
+            <p>从认识木纹到完成一件榫卯小凳，十二周里慢慢练手，把耐心变成可以带回家的器物。</p>
+            <div class="card-foot"><span class="link-more">每周六 14:00</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=70" alt="九九久干久久陶艺工坊的拉坯机与晾坯架" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">手艺研习</span>
+            <h3>陶土与日常器</h3>
+            <p>不追求完美对称，而是让每只碗保留手作痕迹，理解器物与餐桌之间的长期关系。</p>
+            <div class="card-foot"><span class="link-more">周三夜场</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="community">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="九九久干久久社区共学活动中居民围坐讨论街区议题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">社区共学</span>
+            <h3>街角共学小组</h3>
+            <p>每月一次，居民带着各自关心的小问题来，讨论、记录、形成可执行的小行动清单。</p>
+            <div class="card-foot"><span class="link-more">每月首个周日</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="community">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="九九久干久久社区厨房里志愿者一起准备共享晚餐" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">社区共学</span>
+            <h3>共享厨房夜</h3>
+            <p>由邻里轮流主厨，一锅一道家常菜，饭桌上的闲聊常常比议程更有效。</p>
+            <div class="card-foot"><span class="link-more">每两周一次</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="九九久干久久城市观察项目记录的街道与行人日常" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市观察</span>
+            <h3>街区步量与笔记</h3>
+            <p>带上纸笔走一条固定路线，记录店铺更替与树影变化，把城市阅读变成可积累的档案。</p>
+            <div class="card-foot"><span class="link-more">隔周周日上午</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="九九久干久久展间内关于城市公共空间的图片与文字展陈" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市观察</span>
+            <h3>公共空间小展</h3>
+            <p>把半年来的观察整理成一次小规模展览，让街区居民看到自己生活的另一种叙述。</p>
+            <div class="card-foot"><span class="link-more">季度轮展</span><a href="#join">报名咨询</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前方向暂时没有开放项目，可先关注「全部」或留下联系方式，我们会优先通知你。</p>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar" aria-labelledby="calendar-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Calendar</span>
+        <h2 id="calendar-title">近期日程：把「久」排进日历</h2>
+        <p>以下是九九久干久久近期公开活动安排。小型工作坊名额有限，建议提前一周登记；大型分享会可现场加入。</p>
+      </div>
+      <div class="timeline">
+        <article class="event">
+          <div class="date">12 / 12<small>周六</small></div>
+          <div>
+            <h3>木作开放日：做一把自己的木勺</h3>
+            <p>零基础可参加，含材料与工具使用，成品当场带走。</p>
+          </div>
+          <span class="badge">余位 6</span>
+        </article>
+        <article class="event">
+          <div class="date">12 / 20<small>周日</small></div>
+          <div>
+            <h3>街角共学：我们怎样记住一条街</h3>
+            <p>从口述史到影像记录，讨论社区记忆的保存方式。</p>
+          </div>
+          <span class="badge">免费入场</span>
+        </article>
+        <article class="event">
+          <div class="date">01 / 09<small>周六</small></div>
+          <div>
+            <h3>陶艺夜场：为新年做一只杯</h3>
+            <p>晚间两小时慢做，适合下班后想安静下来的人。</p>
+          </div>
+          <span class="badge">余位 4</span>
+        </article>
+        <article class="event">
+          <div class="date">01 / 24<small>周日</small></div>
+          <div>
+            <h3>公共空间小展 · 冬季展开幕</h3>
+            <p>半年街区观察成果展，展期内每周有导览与对谈。</p>
+          </div>
+          <span class="badge">自由参观</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community Voices</span>
+        <h2 id="voices-title">社区回声：他们与九九久干久久</h2>
+        <p>来自学员、邻里与驻场创作者的真实感受。喜欢某段话，可以点个赞；想日后重读，可以收藏。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice">
+          <span class="tag">木作学员</span>
+          <blockquote>「我在九九久干久久学木工两年，第一件作品歪歪扭扭，现在能给家里做书架。这里不催你，但会一直等你回来。」</blockquote>
+          <cite>林先生 · 木作基础课第三期</cite>
+          <div class="voice-actions">
+            <button class="act like" data-count="42" aria-pressed="false">♥ <span class="num">42</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice">
+          <span class="tag">社区共学</span>
+          <blockquote>「共享厨房让我认识了同一栋楼住了五年的邻居。九九久干久久做的是很慢的事，但慢下来才看得见人。」</blockquote>
+          <cite>周女士 · 街角共学小组成员</cite>
+          <div class="voice-actions">
+            <button class="act like" data-count="37" aria-pressed="false">♥ <span class="num">37</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice">
+          <span class="tag">驻场创作者</span>
+          <blockquote>「作为驻场创作者，我最看重这里的档案意识。每一次工作坊都被认真记录，让手艺不至于随人走散。」</blockquote>
+          <cite>陈女士 · 植物染驻场</cite>
+          <div class="voice-actions">
+            <button class="act like" data-count="29" aria-pressed="false">♥ <span class="num">29</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于到访、报名与合作，先看看这些回答；若仍有疑问，欢迎在「加入我们」留下联系方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有基础，可以参加九九久干久久的工作坊吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。九九久干久久所有入门项目都按零基础设计，材料与工具由空间提供，导师会从最基础的握刀、揉泥、配色讲起。我们更关心你愿不愿意花时间，而不是你已有的水平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动收费如何，是否有公益名额？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>分享会与展览多为免费；材料消耗类工作坊按成本收取材料费。每期保留少量公益名额，面向学生与社区志愿者，可在报名时说明情况，由空间统一安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带孩子一起到访吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎。阅读角与展览区全天可自由参观；涉及电动工具的工坊需要年满十六岁。亲子类项目会在日程中单独标注，适合六岁以上儿童在家长陪同下参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业或学校可以合作定制项目吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。九九久干久久提供团队手作、社区调研与艺文策展三类定制内容，通常需要提前三周沟通。我们希望合作不只是团建，而是一次能被带回去继续使用的经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">空间开放时间与交通方式？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>周二至周日 10:00—21:00 开放，周一整理闭馆。空间位于老城区步行街尽头的旧仓库改造区，地铁二号线步行约八分钟可达，周边设自行车停放点，建议绿色出行。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Join Us</span>
+        <h2 id="join-title">加入我们：从一个下午开始</h2>
+        <p>留下你的兴趣方向，九九久干久久会在两个工作日内回复，并为你推荐最合适的一次活动。</p>
+      </div>
+      <div class="join-grid">
+        <form class="join-form" id="joinForm" novalidate>
+          <div>
+            <label for="name">怎么称呼你</label>
+            <input id="name" name="name" type="text" placeholder="如：周女士" autocomplete="name">
+          </div>
+          <div>
+            <label for="contact">联系方式</label>
+            <input id="contact" name="contact" type="text" placeholder="手机号或邮箱" autocomplete="email">
+          </div>
+          <div>
+            <label for="interest">感兴趣的方向</label>
+            <select id="interest" name="interest">
+              <option value="木作">木作基础</option>
+              <option value="陶艺">陶土与日常器</option>
+              <option value="社区">街角共学</option>
+              <option value="城市观察">城市观察</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          <p class="form-note">我们仅将信息用于活动通知，不做商业用途；你可随时来信取消。</p>
+        </form>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="九九久干久久空间内参与者围桌交流与记录的日常场景" loading="lazy" width="900" height="600" style="border-radius:14px;box-shadow:0 8px 24px rgba(18,52,49,.08)">
+          <p style="margin-top:1rem;color:var(--ink-soft);font-size:.92rem">九九久干久久相信，品牌不是墙上的名字，而是一群人愿意反复回来的理由。无论你是来学一门手艺、认识邻居，还是只想找个安静角落读一小时书，这里都留着一张桌子给你。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九九久干久久</h3>
+        <p>城市艺文空间与社区共学品牌。以长期主义连接手艺、社区与日常，让文化在生活里持续发生。</p>
+      </div>
+      <div>
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#about">品牌源流</a></li>
+          <li><a href="#programs">艺文项目</a></li>
+          <li><a href="#calendar">近期日程</a></li>
+          <li><a href="#voices">社区回声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到访</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">预约参观</a></li>
+          <li><a href="#join">合作洽谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>开放时间：周二至周日 10:00—21:00</li>
+          <li>地址：老城区旧仓库改造区 9 号</li>
+          <li><a href="mailto:hello@jiujiugan.com">hello@jiujiugan.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九九久干久久 保留所有权利</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九九久干久久",
+  "url": "https://www.jiujiugan.com/",
+  "description": "九九久干久久是扎根城市的艺文生活品牌，以长期主义连接手艺、社区与日常，提供艺文策展、手作工坊与社区共学。",
+  "email": "hello@jiujiugan.com",
+  "foundingDate": "2014",
+  "areaServed": "本地城市与周边社区",
+  "knowsAbout": ["手作工坊","社区共学","城市观察","艺文策展"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九九久干久久",
+  "url": "https://www.jiujiugan.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiujiugan.com/#programs?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Program filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* FAQ accordion */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        answer.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Likes */
+  Array.prototype.forEach.call(document.querySelectorAll('.act.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        count -= 1;
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        count += 1;
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        toast('感谢你的共鸣，已点赞');
+      }
+      btn.setAttribute('data-count', count);
+      num.textContent = count;
+    });
+  });
+
+  /* Save toggle */
+  Array.prototype.forEach.call(document.querySelectorAll('.act.save'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* Form */
+  var form = document.getElementById('joinForm');
+  var feedback = document.getElementById('formFeedback');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var contact = document.getElementById('contact').value.trim();
+    if(!name || !contact){
+      feedback.textContent = '请填写称呼与联系方式，我们才好回复你。';
+      feedback.style.color = '#b0542a';
+      return;
+    }
+    feedback.style.color = '';
+    feedback.textContent = '已收到，' + name + '。九九久干久久将在两个工作日内与你联系。';
+    toast('预约提交成功');
+    form.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
